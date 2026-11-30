@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1b4332;
+    color: white;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.logo h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo span {
+    font-size: 0.85rem;
+    color: #b7e4c7;
+}
+
+.btn-primary {
+    background-color: #40916c;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #52b788;
+}
+
+/* Main Container Layout */
+.main-container {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 420px;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #e0e0e0;
+    overflow-y: auto;
+}
+
+.filter-box {
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    background: #fafafa;
+}
+
+.filter-box h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    background: #e9ecef;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: 0.2s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: #2d6a4f;
+    color: white;
+}
+
+/* Places List Cards */
+.places-list {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.place-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+    transition: transform 0.2s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+.place-card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.place-card-content {
+    padding: 12px;
+}
+
+.place-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.place-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    color: white;
+}
+
+.badge-1 { background-color: #28a745; }
+.badge-2 { background-color: #d97706; }
+.badge-3 { background-color: #0284c7; }
+
+.place-desc {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.place-meta {
+    font-size: 0.8rem;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.safety-note {
+    background: #f8f9fa;
+    color: #495057;
+    border-left: 3px solid #2d6a4f; /* කොළ පැහැති border එකක් */
+    padding: 6px 10px;
+    border-radius: 0 4px 4px 0;
+    font-size: 0.8rem;
+    margin-top: 6px;
+    line-height: 1.3;
+}
+
+.card-actions {
+    margin-top: 10px;
+}
+
+.btn-add {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #40916c;
+    background: transparent;
+    color: #40916c;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-add.selected {
+    background: #40916c;
+    color: white;
+}
+
+/* Map */
+.map-section {
+    flex: 1;
+    height: 100%;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 8% auto;
+    padding: 24px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 550px;
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.route-origin {
+    color: #2d6a4f;
+    margin-bottom: 12px;
+}
+
+.itinerary-step {
+    padding: 10px;
+    border-left: 3px solid #2d6a4f;
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    border-radius: 0 4px 4px 0;
+}
+
+.itinerary-summary {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 2px solid #eee;
+}
+
+.card-main-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px 6px 0 0;
+}
+
+.gallery-thumbs {
+    display: flex;
+    gap: 5px;
+    padding: 6px 12px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #eee;
+}
+
+.gallery-thumbs .thumb {
+    width: 45px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    transition: transform 0.2s;
+}
+
+.gallery-thumbs .thumb:hover {
+    transform: scale(1.1);
+    border-color: #2d6a4f;
+}

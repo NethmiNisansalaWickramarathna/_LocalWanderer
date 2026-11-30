@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\models\\touristplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\models\\touristplace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\controllers\\placescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\controllers\\placescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\models\\itinerarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\models\\itinerarydtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\migrations\\20260918181450_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\migrations\\20260918181450_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\migrations\\20260918193316_updatelocalimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\migrations\\20260918193316_updatelocalimages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\controllers\\itinerarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\controllers\\itinerarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|d:\\nethu\u0027\u0027\\bit uom sem 04\\ite 2953 - programming group project\\localwanderer_backup\\localwandererapi\\localwandererapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AE45A049-62BA-4567-B2B6-E882465BCE66}|LocalWandererApi\\LocalWandererApi.csproj|solutionrelative:localwandererapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LocalWandererApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAYwLwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T17:56:22.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TouristPlace.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\TouristPlace.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Models\\TouristPlace.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\TouristPlace.cs",
+              "RelativeToolTip": "LocalWandererApi\\Models\\TouristPlace.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T17:55:20.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Models\\Category.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\Category.cs",
+              "RelativeToolTip": "LocalWandererApi\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T17:54:21.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItineraryDtos.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\ItineraryDtos.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Models\\ItineraryDtos.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Models\\ItineraryDtos.cs",
+              "RelativeToolTip": "LocalWandererApi\\Models\\ItineraryDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T18:39:34.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Program.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Program.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Program.cs",
+              "RelativeToolTip": "LocalWandererApi\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T17:57:42.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlacesController.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Controllers\\PlacesController.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Controllers\\PlacesController.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Controllers\\PlacesController.cs",
+              "RelativeToolTip": "LocalWandererApi\\Controllers\\PlacesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T18:24:14.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260918181450_InitialCreate.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Migrations\\20260918181450_InitialCreate.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Migrations\\20260918181450_InitialCreate.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Migrations\\20260918181450_InitialCreate.cs",
+              "RelativeToolTip": "LocalWandererApi\\Migrations\\20260918181450_InitialCreate.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T18:14:50.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260918193316_UpdateLocalImages.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Migrations\\20260918193316_UpdateLocalImages.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Migrations\\20260918193316_UpdateLocalImages.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Migrations\\20260918193316_UpdateLocalImages.cs",
+              "RelativeToolTip": "LocalWandererApi\\Migrations\\20260918193316_UpdateLocalImages.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T19:33:16.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItineraryController.cs",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Controllers\\ItineraryController.cs",
+              "RelativeDocumentMoniker": "LocalWandererApi\\Controllers\\ItineraryController.cs",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\Controllers\\ItineraryController.cs",
+              "RelativeToolTip": "LocalWandererApi\\Controllers\\ItineraryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-18T18:40:16.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LocalWandererApi\\appsettings.json",
+              "ToolTip": "D:\\Nethu\u0027\u0027\\BIT UOM SEM 04\\ITE 2953 - Programming Group Project\\LocalWanderer_Backup\\LocalWandererApi\\LocalWandererApi\\appsettings.json",
+              "RelativeToolTip": "LocalWandererApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-18T17:56:57.072Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

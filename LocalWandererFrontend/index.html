@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalWanderer - Pallebedda Day Trip Planner</title>
+    
+    <!-- Leaflet.js CSS for Interactive Map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <h2>LocalWanderer</h2>
+            <span>Pallebedda (25 km Radius)</span>
+        </div>
+       <div class="nav-actions">
+            <button id="adminToggleBtn" class="btn-primary" style="background:#2d6a4f; margin-right:8px;">⚙ Admin Panel</button>
+            <button id="viewPlanBtn" class="btn-primary">View Day Plan (<span id="planCount">0</span>)</button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Sidebar Controls & Place Cards -->
+        <aside class="sidebar">
+            <div class="filter-box">
+                <h3>Filter by Category</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-category="0">All</button>
+                    <button class="filter-btn" data-category="1">Natural</button>
+                    <button class="filter-btn" data-category="2">Heritage & Religious</button>
+                    <button class="filter-btn" data-category="3">Adventure</button>
+                </div>
+            </div>
+
+            <!-- Places List -->
+            <div id="placesList" class="places-list">
+                <!-- Dynamically populated via JavaScript -->
+            </div>
+        </aside>
+
+        <!-- Interactive Map Container -->
+        <section class="map-section">
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <!-- Admin Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <span id="closeAdminModal" class="close">&times;</span>
+            <h2>Admin - Add New Attraction</h2>
+            <form id="addPlaceForm" style="display:flex; flex-direction:column; gap:10px; margin-top:15px;">
+                <input type="text" id="pName" placeholder="Place Name" required style="padding:8px;">
+                <select id="pCategory" required style="padding:8px;">
+                    <option value="1">Natural & Recreational</option>
+                    <option value="2">Heritage & Religious</option>
+                    <option value="3">Sightseeing & Adventure</option>
+                </select>
+                <textarea id="pDesc" placeholder="Description" rows="2" required style="padding:8px;"></textarea>
+                <input type="number" step="0.1" id="pDist" placeholder="Distance from Pallebedda (km)" required style="padding:8px;">
+                <input type="text" id="pHours" placeholder="Opening Hours (e.g. 08:00 AM - 05:00 PM)" required style="padding:8px;">
+                <input type="number" step="0.0001" id="pLat" placeholder="Latitude (e.g. 6.5367)" required style="padding:8px;">
+                <input type="number" step="0.0001" id="pLon" placeholder="Longitude (e.g. 80.6972)" required style="padding:8px;">
+                <input type="url" id="pImg" placeholder="Image URL (Unsplash or web link)" required style="padding:8px;">
+                <button type="submit" class="btn-primary" style="padding:10px; margin-top:6px;">Save Destination</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Itinerary Drawer / Modal -->
+    <div id="itineraryModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>Your 1-Day Planned Route</h2>
+            <p class="route-origin">Starting Point: <strong>Pallebedda Town Center</strong></p>
+            
+            <div id="itineraryResults">
+                <p>No places selected yet. Add places from the map or list to build your trip!</p>
+            </div>
+
+            <div class="itinerary-summary" id="itinerarySummary" style="display: none;">
+                <h4>Total Traveling Distance: <span id="totalDistance">0</span> km</h4>
+                <p id="routeMessage"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Leaflet.js Script -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
